@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bandiki Jaswanth Kumar — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f8f4fc;--card:#fff;--fg:#24102f;--hero:#3E1B5E;--acc:#7a32b8}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#170a22;--card:#261338;--fg:#f3eafa;--acc:#c99bf0}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#170a22;--card:#261338;--fg:#f3eafa;--acc:#c99bf0}
+*{box-sizing:inherit;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--fg);font:1.05rem/1.65 Inter,system-ui,sans-serif;overflow-wrap:anywhere}a{color:inherit}h1,h2,summary{font-family:"Space Grotesk",sans-serif;line-height:1.1}
+.wrap{max-width:1000px;margin:auto;padding:0 6vw}body>div.wrap{max-width:none;background:var(--hero);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;justify-content:center;padding:1.2rem 0}nav a{text-decoration:none}
+header{max-width:900px;margin:auto;padding:5rem 0 6rem;animation:up .8s both}h1{font-size:clamp(2.5rem,8vw,5rem)}header p{margin-top:1rem;font-size:1.25rem}
+.tape{display:none}section,footer{padding-top:4rem}footer{padding-bottom:3rem}h2{color:var(--acc);font-size:2rem;margin-bottom:1.2rem}
+details,.row{background:var(--card);border-radius:14px;padding:1.1rem 1.3rem;margin-bottom:1rem;box-shadow:0 4px 18px #3e1b5e1f}summary{cursor:pointer;font-weight:700;font-size:1.3rem}details p{padding-top:.6rem}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem}li{background:var(--card);border:1px solid var(--acc);border-radius:99px;padding:.3rem .9rem}
+h1 span{display:block;animation:up .8s both}h1 span:nth-child(2){animation-delay:.15s}h1 span:nth-child(3){animation-delay:.3s}
+body>div.wrap{background:linear-gradient(120deg,#3E1B5E,#6b2a9e,#2a1145,#3E1B5E);background-size:300% 300%;animation:flow 14s ease infinite}
+nav{animation:down .7s both}nav a{background:linear-gradient(currentColor,currentColor) left bottom/0 2px no-repeat;transition:background-size .3s}nav a:hover,nav a:focus-visible{background-size:100% 2px}
+header p{animation:up .8s .5s both}
+.row,details{transition:transform .25s,box-shadow .25s}.row:hover,details:hover{transform:translateY(-4px);box-shadow:0 10px 28px #7a32b840}
+li{transition:transform .2s,background-color .2s,color .2s}li:hover{transform:translateY(-3px) scale(1.05);background:#7a32b8;color:#fff}
+details[open] p{animation:up .4s both}
+.hide{opacity:0;translate:0 30px}.show{transition:opacity .6s,translate .6s,transform .25s,box-shadow .25s,background-color .2s,color .2s}
+@keyframes down{from{opacity:0;transform:translateY(-20px)}}@keyframes flow{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+@keyframes up{from{opacity:0;transform:translateY(25px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
+<header>
+<h1 aria-label="Bandiki Jaswanth Kumar"><span aria-hidden="true">Bandiki</span><span aria-hidden="true">Jaswanth</span><span aria-hidden="true">Kumar</span></h1>
+<p>Aspiring ML engineer. AI and machine learning student in Bengaluru, looking for an AI internship.</p>
+</header>
+</div>
+<main class="wrap">
+<section id="about"><h2>About me</h2>
+<p style="max-width:65ch">I’m an AI and machine learning student with academic project experience in Python, data preprocessing, model development and evaluation. I’m interested in building LLM-enabled workflows and growing my skills in model and API integration, backend development, data pipelines and deployment.</p>
+</section>
+<section id="education"><h2>Education</h2>
+<p class="row"><b>Alliance University, Bengaluru (2023–2027)</b><br>Bachelor of Technology, CGPA 7.5</p><p class="row"><b>Lakshyaa Junior College, Guntur (2021–2023)</b><br>BIEAP, MPC, 91.6%</p><p class="row"><b>Kiddys High School, Adoni (2020–2021)</b><br>10th grade, 94.5%</p>
+</section>
+<section id="skills"><h2>Skills</h2>
+<ul><li>C</li><li>C++</li><li>Python</li><li>MySQL</li><li>Pandas</li><li>NumPy</li><li>Scikit-Learn</li><li>TensorFlow</li><li>Data structures and algorithms</li><li>Data analytics</li><li>LLM integration (Ollama, LM Studio, OpenAI APIs)</li><li>Django</li><li>Streamlit</li><li>Apache Airflow</li><li>Docker</li><li>VS Code</li><li>Google Colab</li></ul>
+</section>
+<section id="projects"><h2>Projects</h2>
+<details name="w" open><summary>TechNest</summary><p>An online gadget store built with React and Node.js, with product pages, its own logo and a contact form.</p></details>
+<details name="w"><summary>Smart waste bin</summary><p>An IoT-based system that uses sensors to detect and separate dry and wet waste automatically, improving segregation efficiency through automated monitoring and real-time data analysis.</p></details>
+<details name="w"><summary>Heart disease prediction</summary><p>A classifier using Logistic Regression, Random Forest and XGBoost on clinical data, with preprocessing, class balancing, ROC-AUC evaluation and SHAP for interpretability.</p></details>
+<details name="w"><summary>Solar power forecasting</summary><p>A machine learning model that forecasts solar power from weather conditions, built with Python and Power BI.</p></details>
+</section>
+<section id="achievements"><h2>Achievements</h2>
+<p class="row"><b>Certifications</b><br>Azure AI Fundamentals (Microsoft)<br>Python for Data Science (Coursera)<br>Introduction to Machine Learning (NPTEL)</p><p class="row"><b>Highlights</b><br>Completed multiple AI and ML projects with Python, Scikit-learn, TensorFlow and Pandas, building analytical and problem-solving skills through coding practice.</p>
+</section>
+<footer id="contact"><h2>Say hello</h2>
+<p><a href="mailto:jashwanthjk1011@gmail.com">jashwanthjk1011@gmail.com</a><br><a href="tel:+919010040677">+91 90100 40677</a><br><a href="https://linkedin.com/in/bandiki-jashwanth-kumar-94044b34b" target="_blank" rel="noopener">LinkedIn</a><br><a href="https://github.com/Bandikijaswanth" target="_blank" rel="noopener">GitHub</a></p>
+</footer>
+</main>
+<script>
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const io=new IntersectionObserver(es=>{let n=0;es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;io.unobserve(t);
+    setTimeout(()=>{t.classList.add('show');t.classList.remove('hide');setTimeout(()=>t.classList.remove('show'),700)},n++*70)})});
+  document.querySelectorAll('main h2,main section>p,details,li,footer p').forEach(el=>{el.classList.add('hide');io.observe(el)});
+}
+</script>
+</body>
+</html>
